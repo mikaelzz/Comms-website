@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=11">
+<link rel="stylesheet" href="css/style.css?v=15">
 </script>
 </head>
 <body id="top">
@@ -123,7 +123,7 @@
   <!-- ============ HERO ============ -->
   <section class="hero container">
     <div class="hero-copy">
-      <h1><span class="squiggle">fluffy</span> art of your character</h1>
+      <h1><span class="w"><span class="squiggle">fluffy</span></span> <span class="w">art</span> <span class="w">of</span> <span class="w">your</span> <span class="w">character</span></h1>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#prices">See prices</a>
         <a class="btn btn-soft" href="#art">Browse art</a>
@@ -237,59 +237,31 @@
 
       <div class="prices">
         <article class="price-card" data-price="headshot" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="price-modal">
-          <div class="price-top">
-            <div class="price-thumb"><img src="assets/majkel-head.png" alt="" loading="lazy"></div>
-            <header>
-              <h3>Headshot</h3>
-              <p class="price-from">from 20 EUR</p>
-            </header>
-          </div>
-          <div class="price-more">
-            <span class="price-more-text">click for details, add-ons and examples</span>
-            <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
-          </div>
+          <img class="card-bg" src="assets/majkel-head.png" alt="" loading="lazy">
+          <p class="price-from">from 20 EUR</p>
+          <header><h3>Headshot</h3></header>
+          <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
         </article>
 
         <article class="price-card" data-price="halfbody" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="price-modal">
-          <div class="price-top">
-            <div class="price-thumb"><img src="assets/majkel-body.png" alt="" loading="lazy"></div>
-            <header>
-              <h3>Halfbody</h3>
-              <p class="price-from">from 45 EUR</p>
-            </header>
-          </div>
-          <div class="price-more">
-            <span class="price-more-text">click for details, add-ons and examples</span>
-            <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
-          </div>
+          <img class="card-bg" src="assets/majkel-body.png" alt="" loading="lazy">
+          <p class="price-from">from 45 EUR</p>
+          <header><h3>Halfbody</h3></header>
+          <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
         </article>
 
         <article class="price-card" data-price="fullbody" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="price-modal">
-          <div class="price-top">
-            <div class="price-thumb"><img src="assets/majkel-body.png" alt="" loading="lazy"></div>
-            <header>
-              <h3>Fullbody</h3>
-              <p class="price-from">from 65 EUR</p>
-            </header>
-          </div>
-          <div class="price-more">
-            <span class="price-more-text">click for details, add-ons and examples</span>
-            <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
-          </div>
+          <img class="card-bg" src="assets/majkel-body.png" alt="" loading="lazy">
+          <p class="price-from">from 65 EUR</p>
+          <header><h3>Fullbody</h3></header>
+          <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
         </article>
 
         <article class="price-card" data-price="refsheet" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="price-modal">
-          <div class="price-top">
-            <div class="price-thumb"><img src="assets/majkel-body.png" alt="" loading="lazy"></div>
-            <header>
-              <h3>Reference sheet</h3>
-              <p class="price-from">from 110 EUR</p>
-            </header>
-          </div>
-          <div class="price-more">
-            <span class="price-more-text">click for details, add-ons and examples</span>
-            <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
-          </div>
+          <img class="card-bg" src="assets/majkel-body.png" alt="" loading="lazy">
+          <p class="price-from">from 110 EUR</p>
+          <header><h3>Reference sheet</h3></header>
+          <span class="card-open-icon" aria-hidden="true"><svg class="i"><use href="#i-expand"/></svg></span>
         </article>
       </div>
 
@@ -336,10 +308,10 @@
         <h2>About Me</h2>
         <p>
           I'm Majkel, an up and coming furry artist from Poland. I've been drawing
-          since around 2023
+          since around 2023.
         </p>
         <p>
-          My style is mostly chiby, with thick lineart and pastel colors
+          My style is mostly chiby, with thick lineart and pastel colors.
           When I'm not drawing I code random stuff (like this website lol) or just doom scroll
         </p>
         <p class="about-clock">
@@ -742,7 +714,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
-<script src="js/site.js?v=6"></script>
-<script src="js/hero3d.js"></script>
+<script src="js/site.js?v=7"></script>
+<script src="js/hero3d.js?v=2"></script>
 </body>
 </html>

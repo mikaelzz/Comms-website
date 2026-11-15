@@ -95,8 +95,13 @@
   });
 
   var clock = new THREE.Clock();
+  var introT0 = null;
   function tick() {
     var t = clock.getElapsedTime();
+    /* opening: the pastel shapes scale in during the first second */
+    if (introT0 === null) introT0 = t;
+    var intro = Math.min(1, (t - introT0) / 1.1);
+    world.scale.setScalar(0.55 + 0.45 * (1 - Math.pow(1 - intro, 3)));
     for (var i = 0; i < world.children.length; i++) {
       var m = world.children[i];
       var d = m.userData;

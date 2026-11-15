@@ -370,6 +370,50 @@
   tickClock();
   setInterval(tickClock, 1000);
 
+  /* scroll reveals: same springy language as the opening, one-time pops.
+     JS adds .anim-pending (hide) so without JS everything stays visible. */
+  function wireScrollReveal() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!("IntersectionObserver" in window)) return;
+    var groups = [
+      ["#art .section-head", "rise", 0],
+      ["#art .tile", "pop", 70],
+      ["#prices .section-head", "rise", 0],
+      ["#prices .price-card", "rise", 80],
+      ["#process .steps li", "slide", 95],
+      ["#about .about-art", "pop", 0],
+      ["#about .about-copy > *", "rise", 80],
+      ["#contact .contact-panel > h2", "rise", 0],
+      ["#contact .contact-panel > p", "rise", 70],
+      ["#contact .contact-btn", "pop", 70],
+      ["#contact .tos-box", "rise", 140],
+      [".footer-inner", "rise", 0]
+    ];
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        observer.unobserve(el); /* reveal once, then leave it alone */
+        el.classList.add("in");
+        el.addEventListener("animationend", function () {
+          /* clear the animation so hover transforms work again */
+          el.classList.remove("anim-pending", "in");
+          el.removeAttribute("data-motion");
+          el.style.animationDelay = "";
+        }, { once: true });
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    groups.forEach(function (g) {
+      Array.prototype.slice.call(document.querySelectorAll(g[0])).forEach(function (el, i) {
+        el.classList.add("anim-pending");
+        el.setAttribute("data-motion", g[1]);
+        el.style.animationDelay = (i * g[2]) + "ms";
+        observer.observe(el);
+      });
+    });
+  }
+  wireScrollReveal();
+
   /* footer year */
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
