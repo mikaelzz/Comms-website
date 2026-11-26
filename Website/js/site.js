@@ -376,8 +376,6 @@
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (!("IntersectionObserver" in window)) return;
     var groups = [
-      ["#art .section-head", "rise", 0],
-      ["#art .tile", "pop", 70],
       ["#prices .section-head", "rise", 0],
       ["#prices .price-card", "rise", 80],
       ["#process .steps li", "slide", 95],
